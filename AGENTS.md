@@ -14,9 +14,10 @@ Três agentes de IA editam estes projetos (Claude Code, Antigravity CLI `agy`, C
 regras de convivência — divisão de trabalho, arquivos congelados e protocolo de
 entrega — estão em `~/projetos/FORCA-TAREFA.md`. **Leia antes de editar.**
 
-Em resumo: não toque em `prompts/`, `.claude/skills/` nem em nenhum `CLAUDE.md`
-sem passar pelo Claude Code; não releia o workspace inteiro para uma tarefa pontual;
-e ao terminar devolva a saída do verificador, não o diff.
+Seu papel na sessão (**Coordenador Ativo** ou **Executor Delegado**, veja `BASTAO.md`
+ou `HANDOFF.md` e `FORCA-TAREFA.md` §5 e §6.1) define sua autonomia sobre arquivos
+congelados e commits. Em qualquer papel: não releia o workspace inteiro para tarefa
+pontual, respeite a §4.2 (dados de terceiros) e feche sempre com o verificador verde.
 
 ## Verificador (rode ao terminar, e cole a saída)
 
